@@ -1,0 +1,43 @@
+{
+  "name": "@anthropic/chrome-browser-agent",
+  "version": "0.1.0",
+  "description": "Browser automation toolkit for Chrome extensions using CDP (Chrome DevTools Protocol). Powers AI agents that interact with web pages.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./modules/*": "./src/modules/*",
+    "./tool-handlers/*": "./src/tool-handlers/*",
+    "./managers/*": "./src/managers/*",
+    "./content/*": "./src/content/*",
+    "./tools/*": "./src/tools/*"
+  },
+  "files": [
+    "src/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "chrome-extension",
+    "browser-automation",
+    "cdp",
+    "devtools-protocol",
+    "ai-agent",
+    "accessibility-tree",
+    "web-automation"
+  ],
+  "author": "Hanzi Li",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/chrome-browser-agent"
+  },
+  "bugs": {
+    "url": "https://github.com/hanzili/chrome-browser-agent/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "peerDependencies": {},
+  "devDependencies": {}
+}
